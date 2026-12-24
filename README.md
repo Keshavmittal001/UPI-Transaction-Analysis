@@ -80,11 +80,11 @@ These filters allow users to explore transaction data from multiple perspectives
 
 ### Page 1 – Monthly Transaction Analysis
 
-![Monthly Transaction Analysis](Dashboard_Screenshots/Dashboard_Page_1.png)
+![Monthly Transaction Analysis](Dashboard_Page_1.png.png)
 
 ### Page 2 – Transaction Analysis Matrix
 
-![Transaction Analysis Matrix](Dashboard_Screenshots/Dashboard_Page_2.png)
+![Transaction Analysis Matrix](Dashboard_Page_2.png)
 
 ## 💡 Key Learnings
 
